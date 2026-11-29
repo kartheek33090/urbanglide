@@ -1,25 +1,35 @@
-
 # Maven
 target/
 !.mvn/wrapper/maven-wrapper.jar
 
-# IDE
+# Java
+*.class
+
+# STS / Eclipse
 .classpath
 .project
 .settings/
+.springBeans
+.sts4-cache/
+
+# IntelliJ
 .idea/
 *.iml
+
+# VS Code
 .vscode/
 
 # Logs
 *.log
 
-# Environment files and secrets
-.env
-.env.*
-application-local.properties
-application-secret.properties
-
 # OS
 .DS_Store
 Thumbs.db
+
+# Environment / secrets
+.env
+application-local.properties
+application-secret.properties
+
+# Maven generated files
+.flattened-pom.xml
