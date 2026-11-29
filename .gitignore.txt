@@ -1,12 +1,18 @@
 
-# Maven
+# Java / Maven
 target/
-!.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
 
-# IDE
+# Eclipse / Spring Tool Suite
+.metadata/
+.recommenders/
 .classpath
 .project
 .settings/
+
+# IntelliJ / VS Code
 .idea/
 *.iml
 .vscode/
@@ -14,15 +20,16 @@ target/
 # Logs
 *.log
 
-# Environment files and secrets
+# Environment and secrets
 .env
 .env.*
 application-local.properties
 application-secret.properties
 
-# OS
+# Node / React
+node_modules/
+dist/
+
+# Operating System
 .DS_Store
 Thumbs.db
-# Eclipse / Spring Tool Suite
-.metadata/
-.recommenders/
