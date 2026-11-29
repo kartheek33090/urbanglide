@@ -1,0 +1,67 @@
+1.registration/login 
+
+POST
+http://localhost:8001/auth/register
+
+Json:
+{
+  "username": "demo_user",
+  "email": "demo@gmail.com",
+  "password": "Password@123",
+  "role": "PASSENGER"
+}
+
+
+
+2.drivers
+
+POST http://localhost:8003/drivers
+GET http://localhost:8003/drivers/available
+
+Json:
+{
+  "name": "Rahul Kumar",
+  "phone": "9876543210",
+  "vehicleNumber": "AP39AB1234",
+  "vehicleType": "CAR",
+  "available": true,
+  "latitude": 16.3067,
+  "longitude": 80.4365
+}
+
+
+3.rides
+
+POST   http://localhost:8002/rides
+
+Json 
+{
+  "passengerId": 1,
+  "driverId": null,
+  "pickupLocation": "Vaddeswaram",
+  "dropLocation": "Vijayawada",
+  "fare": 350.00,
+  "status": "REQUESTED"
+}
+ 
+Assign driver to ride 
+
+PUT http://localhost:8002/rides/1/driver/1
+STATUS  http://localhost:8002/rides/1/status?status=DRIVER_ARRIVED
+
+
+
+4.PAYMENT
+
+POST   http://localhost:8004/payments
+
+Json:
+{
+  "rideId": 1,
+  "passengerId": 1,
+  "amount": 350.00,
+  "status": "PENDING",
+  "paymentMethod": "UPI"
+}
+
+GET  http://localhost:8004/payments/ride/1

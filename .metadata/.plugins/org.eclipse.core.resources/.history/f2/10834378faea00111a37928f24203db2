@@ -1,0 +1,63 @@
+
+package com.klu.security;
+
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.http.HttpMethod;
+import org.springframework.security.config.annotation.web.builders.HttpSecurity;
+import org.springframework.security.config.annotation.web.configuration.EnableWebSecurity;
+import org.springframework.security.config.http.SessionCreationPolicy;
+import org.springframework.security.web.SecurityFilterChain;
+import org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter;
+
+@Configuration
+@EnableWebSecurity
+public class SecurityConfig {
+
+    @Bean
+    public SecurityFilterChain securityFilterChain(
+            HttpSecurity http,
+            JwtAuthenticationFilter jwtAuthenticationFilter) throws Exception {
+
+        http
+            .csrf(csrf -> csrf.disable())
+
+            .sessionManagement(session ->
+                session.sessionCreationPolicy(SessionCreationPolicy.STATELESS)
+            )
+
+            .authorizeHttpRequests(auth -> auth
+
+                // Only ADMIN can add drivers
+                .requestMatchers(HttpMethod.POST, "/drivers")
+                    .hasRole("ADMIN")
+
+                // Only ADMIN can update drivers
+                .requestMatchers(HttpMethod.PUT, "/drivers/*")
+                    .hasRole("ADMIN")
+
+                // Only ADMIN can delete drivers
+                .requestMatchers(HttpMethod.DELETE, "/drivers/*")
+                    .hasRole("ADMIN")
+
+                // All authenticated roles can see safe available-driver details
+                .requestMatchers(HttpMethod.GET, "/drivers/available")
+                    .hasAnyRole("ADMIN", "PASSENGER", "DRIVER")
+
+                // Only ADMIN can see complete driver records
+                .requestMatchers(HttpMethod.GET, "/drivers", "/drivers/*")
+                    .hasRole("ADMIN")
+
+                // All other requests require authentication
+                .anyRequest().authenticated()
+            )
+
+            .addFilterBefore(
+                jwtAuthenticationFilter,
+                UsernamePasswordAuthenticationFilter.class
+            );
+
+        return http.build();
+    }
+}
+

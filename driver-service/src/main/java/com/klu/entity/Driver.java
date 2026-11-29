@@ -1,3 +1,4 @@
+
 package com.klu.entity;
 
 import jakarta.persistence.*;
@@ -29,12 +30,16 @@ public class Driver {
 
     private double longitude;
 
+    @Column(name = "auth_user_id", unique = true)
+    private Long authUserId;
+
     public Driver() {
     }
 
     public Driver(String name, String phone, String vehicleNumber,
-                   String vehicleType, boolean available,
-                   double latitude, double longitude) {
+                  String vehicleType, boolean available,
+                  double latitude, double longitude) {
+
         this.name = name;
         this.phone = phone;
         this.vehicleNumber = vehicleNumber;
@@ -102,5 +107,13 @@ public class Driver {
 
     public void setLongitude(double longitude) {
         this.longitude = longitude;
+    }
+
+    public Long getAuthUserId() {
+        return authUserId;
+    }
+
+    public void setAuthUserId(Long authUserId) {
+        this.authUserId = authUserId;
     }
 }

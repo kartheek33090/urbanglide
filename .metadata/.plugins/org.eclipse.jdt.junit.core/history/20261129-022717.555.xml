@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><testrun name="DriverServiceTest" project="driver-service" tests="8" started="8" failures="0" errors="0" ignored="0">
+  <testsuite name="com.klu.service.DriverServiceTest" time="2.328" displayname="DriverServiceTest" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.DriverServiceTest]">
+    <testcase name="testGetDriverById" classname="com.klu.service.DriverServiceTest" time="2.263" displayname="testGetDriverById()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.DriverServiceTest]/[method:testGetDriverById()]"/>
+    <testcase name="testUpdateAvailability" classname="com.klu.service.DriverServiceTest" time="0.021" displayname="testUpdateAvailability()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.DriverServiceTest]/[method:testUpdateAvailability()]"/>
+    <testcase name="testUpdateDriver" classname="com.klu.service.DriverServiceTest" time="0.004" displayname="testUpdateDriver()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.DriverServiceTest]/[method:testUpdateDriver()]"/>
+    <testcase name="testDeleteDriver" classname="com.klu.service.DriverServiceTest" time="0.009" displayname="testDeleteDriver()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.DriverServiceTest]/[method:testDeleteDriver()]"/>
+    <testcase name="testAddDriver" classname="com.klu.service.DriverServiceTest" time="0.005" displayname="testAddDriver()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.DriverServiceTest]/[method:testAddDriver()]"/>
+    <testcase name="testGetAvailableDrivers" classname="com.klu.service.DriverServiceTest" time="0.007" displayname="testGetAvailableDrivers()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.DriverServiceTest]/[method:testGetAvailableDrivers()]"/>
+    <testcase name="testGetAllDrivers" classname="com.klu.service.DriverServiceTest" time="0.002" displayname="testGetAllDrivers()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.DriverServiceTest]/[method:testGetAllDrivers()]"/>
+    <testcase name="testGetDriverByAuthUserId" classname="com.klu.service.DriverServiceTest" time="0.009" displayname="testGetDriverByAuthUserId()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.DriverServiceTest]/[method:testGetDriverByAuthUserId()]"/>
+  </testsuite>
+</testrun>

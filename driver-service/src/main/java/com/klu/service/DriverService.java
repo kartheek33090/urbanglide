@@ -1,12 +1,15 @@
+
 package com.klu.service;
 
 import com.klu.entity.Driver;
+import com.klu.dto.DriverAvailabilityResponse;
 import com.klu.repository.DriverRepository;
 
 import org.springframework.stereotype.Service;
 
 import java.util.List;
 import java.util.Optional;
+import java.util.stream.Collectors;
 
 @Service
 public class DriverService {
@@ -29,8 +32,24 @@ public class DriverService {
         return driverRepository.findById(id);
     }
 
-    public List<Driver> getAvailableDrivers() {
-        return driverRepository.findByAvailableTrue();
+    public Driver getDriverByAuthUserId(Long authUserId) {
+        return driverRepository.findByAuthUserId(authUserId)
+                .orElseThrow(() ->
+                        new RuntimeException("Driver profile not found"));
+    }
+
+    public List<DriverAvailabilityResponse> getAvailableDrivers() {
+
+        return driverRepository.findByAvailableTrue()
+                .stream()
+                .map(driver -> new DriverAvailabilityResponse(
+                        driver.getId(),
+                        driver.getName(),
+                        driver.getVehicleType(),
+                        driver.getLatitude(),
+                        driver.getLongitude()
+                ))
+                .collect(Collectors.toList());
     }
 
     public Driver updateDriver(Long id, Driver updatedDriver) {
@@ -46,6 +65,18 @@ public class DriverService {
         driver.setAvailable(updatedDriver.isAvailable());
         driver.setLatitude(updatedDriver.getLatitude());
         driver.setLongitude(updatedDriver.getLongitude());
+
+        return driverRepository.save(driver);
+    }
+
+    // Change driver availability
+    public Driver updateAvailability(Long id, boolean available) {
+
+        Driver driver = driverRepository.findById(id)
+                .orElseThrow(() ->
+                        new RuntimeException("Driver not found"));
+
+        driver.setAvailable(available);
 
         return driverRepository.save(driver);
     }

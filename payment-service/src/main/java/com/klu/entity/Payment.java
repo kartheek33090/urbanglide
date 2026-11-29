@@ -1,9 +1,15 @@
+
 package com.klu.entity;
 
 import jakarta.persistence.*;
 
 @Entity
-@Table(name = "payments")
+@Table(
+    name = "payments",
+    uniqueConstraints = {
+        @UniqueConstraint(columnNames = "rideId")
+    }
+)
 public class Payment {
 
     @Id
@@ -15,6 +21,9 @@ public class Payment {
 
     @Column(nullable = false)
     private Long passengerId;
+
+    @Column(nullable = false)
+    private Long driverId;
 
     @Column(nullable = false)
     private double amount;
@@ -45,6 +54,14 @@ public class Payment {
 
     public void setPassengerId(Long passengerId) {
         this.passengerId = passengerId;
+    }
+
+    public Long getDriverId() {
+        return driverId;
+    }
+
+    public void setDriverId(Long driverId) {
+        this.driverId = driverId;
     }
 
     public double getAmount() {

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><testrun name="DriverServiceApplicationTests" project="driver-service" tests="3" started="3" failures="0" errors="0" ignored="0">
+  <testsuite name="com.klu.DriverServiceApplicationTests" time="0.279" displayname="DriverServiceApplicationTests" uniqueid="[engine:junit-jupiter]/[class:com.klu.DriverServiceApplicationTests]">
+    <testcase name="driverServicePortTest" classname="com.klu.DriverServiceApplicationTests" time="0.267" displayname="driverServicePortTest()" uniqueid="[engine:junit-jupiter]/[class:com.klu.DriverServiceApplicationTests]/[method:driverServicePortTest()]"/>
+    <testcase name="applicationNameTest" classname="com.klu.DriverServiceApplicationTests" time="0.006" displayname="applicationNameTest()" uniqueid="[engine:junit-jupiter]/[class:com.klu.DriverServiceApplicationTests]/[method:applicationNameTest()]"/>
+    <testcase name="contextLoads" classname="com.klu.DriverServiceApplicationTests" time="0.004" displayname="contextLoads()" uniqueid="[engine:junit-jupiter]/[class:com.klu.DriverServiceApplicationTests]/[method:contextLoads()]"/>
+  </testsuite>
+</testrun>

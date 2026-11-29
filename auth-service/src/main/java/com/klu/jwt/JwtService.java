@@ -1,3 +1,4 @@
+
 package com.klu.jwt;
 
 import io.jsonwebtoken.Claims;
@@ -26,6 +27,24 @@ public class JwtService {
         );
     }
 
+    public String generateToken(
+            Long userId,
+            String username,
+            String role) {
+
+        return Jwts.builder()
+                .subject(username)
+                .claim("userId", userId)
+                .claim("role", role)
+                .issuedAt(new Date())
+                .expiration(
+                        new Date(System.currentTimeMillis() + expiration)
+                )
+                .signWith(getSigningKey())
+                .compact();
+    }
+
+    // Kept for compatibility with any existing two-argument calls.
     public String generateToken(String username, String role) {
 
         return Jwts.builder()
@@ -40,9 +59,18 @@ public class JwtService {
     }
 
     public String extractUsername(String token) {
+        return getClaims(token).getSubject();
+    }
 
-        return getClaims(token)
-                .getSubject();
+    public Long extractUserId(String token) {
+
+        Number userId = getClaims(token).get("userId", Number.class);
+
+        return userId == null ? null : userId.longValue();
+    }
+
+    public String extractRole(String token) {
+        return getClaims(token).get("role", String.class);
     }
 
     public boolean isTokenValid(String token) {

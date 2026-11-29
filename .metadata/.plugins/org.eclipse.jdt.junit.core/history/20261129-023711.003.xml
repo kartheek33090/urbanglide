@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><testrun name="RideServiceTest" project="ride-service" tests="21" started="21" failures="1" errors="0" ignored="0">
+  <testsuite name="com.klu.service.RideServiceTest" time="3.099" displayname="RideServiceTest" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.RideServiceTest]">
+    <testcase name="testAdminCanUpdateRideStatus" classname="com.klu.service.RideServiceTest" time="2.813" displayname="testAdminCanUpdateRideStatus()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.RideServiceTest]/[method:testAdminCanUpdateRideStatus()]"/>
+    <testcase name="testPassengerCannotViewOtherRide" classname="com.klu.service.RideServiceTest" time="0.016" displayname="testPassengerCannotViewOtherRide()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.RideServiceTest]/[method:testPassengerCannotViewOtherRide()]"/>
+    <testcase name="testGetRideForAssignedDriver" classname="com.klu.service.RideServiceTest" time="0.011" displayname="testGetRideForAssignedDriver()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.RideServiceTest]/[method:testGetRideForAssignedDriver()]"/>
+    <testcase name="testGetRideForPassenger" classname="com.klu.service.RideServiceTest" time="0.009" displayname="testGetRideForPassenger()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.RideServiceTest]/[method:testGetRideForPassenger()]"/>
+    <testcase name="testAssignDriver" classname="com.klu.service.RideServiceTest" time="0.028" displayname="testAssignDriver()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.RideServiceTest]/[method:testAssignDriver()]"/>
+    <testcase name="testBookRide" classname="com.klu.service.RideServiceTest" time="0.02" displayname="testBookRide()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.RideServiceTest]/[method:testBookRide()]"/>
+    <testcase name="testDriverArrived" classname="com.klu.service.RideServiceTest" time="0.013" displayname="testDriverArrived()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.RideServiceTest]/[method:testDriverArrived()]"/>
+    <testcase name="testAssignDriverToNonRequestedRide" classname="com.klu.service.RideServiceTest" time="0.009" displayname="testAssignDriverToNonRequestedRide()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.RideServiceTest]/[method:testAssignDriverToNonRequestedRide()]"/>
+    <testcase name="testGetAllRides" classname="com.klu.service.RideServiceTest" time="0.007" displayname="testGetAllRides()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.RideServiceTest]/[method:testGetAllRides()]"/>
+    <testcase name="testDriverCannotUpdateUnassignedRide" classname="com.klu.service.RideServiceTest" time="0.006" displayname="testDriverCannotUpdateUnassignedRide()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.RideServiceTest]/[method:testDriverCannotUpdateUnassignedRide()]"/>
+    <testcase name="testGetDriverRides" classname="com.klu.service.RideServiceTest" time="0.008" displayname="testGetDriverRides()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.RideServiceTest]/[method:testGetDriverRides()]"/>
+    <testcase name="testDriverCannotSkipRideStatus" classname="com.klu.service.RideServiceTest" time="0.007" displayname="testDriverCannotSkipRideStatus()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.RideServiceTest]/[method:testDriverCannotSkipRideStatus()]"/>
+    <testcase name="testGetRideForAdmin" classname="com.klu.service.RideServiceTest" time="0.004" displayname="testGetRideForAdmin()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.RideServiceTest]/[method:testGetRideForAdmin()]"/>
+    <testcase name="testGetRide" classname="com.klu.service.RideServiceTest" time="0.004" displayname="testGetRide()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.RideServiceTest]/[method:testGetRide()]"/>
+    <testcase name="testRideInProgress" classname="com.klu.service.RideServiceTest" time="0.005" displayname="testRideInProgress()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.RideServiceTest]/[method:testRideInProgress()]"/>
+    <testcase name="testAssignUnavailableDriver" classname="com.klu.service.RideServiceTest" time="0.008" displayname="testAssignUnavailableDriver()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.RideServiceTest]/[method:testAssignUnavailableDriver()]"/>
+    <testcase name="testGetRideNotFound" classname="com.klu.service.RideServiceTest" time="0.006" displayname="testGetRideNotFound()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.RideServiceTest]/[method:testGetRideNotFound()]"/>
+    <testcase name="testCompleteRideAndRegisterPayment" classname="com.klu.service.RideServiceTest" time="0.08" displayname="testCompleteRideAndRegisterPayment()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.RideServiceTest]/[method:testCompleteRideAndRegisterPayment()]">
+      <failure>
+        <expected>paymentClient.registerCompletedRidePayment(
+    "urbanglide-internal-2026",
+    1L,
+    23L,
+    40L,
+    194.0d
+);</expected>
+        <actual>paymentClient.registerCompletedRidePayment(
+    "urbanglide-internal-2026",
+    null,
+    23L,
+    40L,
+    194.0d
+);
+</actual>
+        Argument(s) are different! Wanted:
+paymentClient.registerCompletedRidePayment(
+    "urbanglide-internal-2026",
+    1L,
+    23L,
+    40L,
+    194.0d
+);
+-&gt; at com.klu.service.RideServiceTest.testCompleteRideAndRegisterPayment(RideServiceTest.java:425)
+Actual invocations have different arguments at position [1]:
+paymentClient.registerCompletedRidePayment(
+    "urbanglide-internal-2026",
+    null,
+    23L,
+    40L,
+    194.0d
+);
+-&gt; at com.klu.service.RideService.updateStatus(RideService.java:190)
+&#13;
+	at com.klu.service.RideServiceTest.testCompleteRideAndRegisterPayment(RideServiceTest.java:425)&#13;
+&#13;
+
+      </failure>
+    </testcase>
+    <testcase name="testPassengerCannotUpdateRideStatus" classname="com.klu.service.RideServiceTest" time="0.006" displayname="testPassengerCannotUpdateRideStatus()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.RideServiceTest]/[method:testPassengerCannotUpdateRideStatus()]"/>
+    <testcase name="testAssignDriverWhenAlreadyAssigned" classname="com.klu.service.RideServiceTest" time="0.01" displayname="testAssignDriverWhenAlreadyAssigned()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.RideServiceTest]/[method:testAssignDriverWhenAlreadyAssigned()]"/>
+    <testcase name="testGetPassengerRides" classname="com.klu.service.RideServiceTest" time="0.007" displayname="testGetPassengerRides()" uniqueid="[engine:junit-jupiter]/[class:com.klu.service.RideServiceTest]/[method:testGetPassengerRides()]"/>
+  </testsuite>
+</testrun>

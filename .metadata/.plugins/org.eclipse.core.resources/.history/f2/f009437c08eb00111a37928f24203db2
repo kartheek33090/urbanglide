@@ -1,0 +1,174 @@
+
+package com.klu.service;
+
+import com.klu.client.DriverClient;
+import com.klu.dto.BookRideRequest;
+import com.klu.entity.Ride;
+import com.klu.entity.RideStatus;
+import com.klu.repository.RideRepository;
+
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.stereotype.Service;
+
+import java.util.List;
+import java.util.Map;
+
+@Service
+public class RideService {
+
+    private final RideRepository rideRepository;
+    private final FareService fareService;
+    private final DriverClient driverClient;
+
+    @Value("${internal.service-key}")
+    private String internalServiceKey;
+
+    public RideService(
+            RideRepository rideRepository,
+            FareService fareService,
+            DriverClient driverClient) {
+
+        this.rideRepository = rideRepository;
+        this.fareService = fareService;
+        this.driverClient = driverClient;
+    }
+
+    // Passenger books a ride
+    public Ride bookRide(BookRideRequest request, Long passengerId) {
+
+        Ride ride = new Ride();
+
+        ride.setPassengerId(passengerId);
+        ride.setPickupLocation(request.getPickupLocation());
+        ride.setDropLocation(request.getDropLocation());
+
+        double fare = fareService.calculateFare(
+                request.getDistanceInKm()
+        );
+
+        ride.setFare(fare);
+        ride.setStatus(RideStatus.REQUESTED);
+
+        return rideRepository.save(ride);
+    }
+
+    // Admin views all rides
+    public List<Ride> getAllRides() {
+        return rideRepository.findAll();
+    }
+
+    // Get ride by ID
+    public Ride getRide(Long id) {
+        return rideRepository.findById(id)
+                .orElseThrow(() ->
+                        new RuntimeException("Ride not found"));
+    }
+
+    // Check ride ownership
+    public Ride getRideForUser(Long id, Long userId, String role) {
+
+        Ride ride = getRide(id);
+
+        if ("ROLE_ADMIN".equals(role)) {
+            return ride;
+        }
+
+        if ("ROLE_PASSENGER".equals(role)
+                && ride.getPassengerId().equals(userId)) {
+            return ride;
+        }
+
+        if ("ROLE_DRIVER".equals(role)
+                && ride.getDriverId() != null
+                && ride.getDriverId().equals(userId)) {
+            return ride;
+        }
+
+        throw new RuntimeException(
+                "You are not allowed to view this ride"
+        );
+    }
+
+    // Passenger views their rides
+    public List<Ride> getPassengerRides(Long passengerId) {
+        return rideRepository.findByPassengerId(passengerId);
+    }
+
+    // Driver views assigned rides
+    public List<Ride> getDriverRides(Long driverId) {
+        return rideRepository.findByDriverId(driverId);
+    }
+
+    // Update ride status
+    public Ride updateStatus(
+            Long id,
+            RideStatus status,
+            Long userId,
+            String role) {
+
+        Ride ride = getRide(id);
+
+        if ("ROLE_DRIVER".equals(role)) {
+
+            if (ride.getDriverId() == null
+                    || !ride.getDriverId().equals(userId)) {
+                throw new RuntimeException(
+                        "You are not assigned to this ride"
+                );
+            }
+
+            if (status != RideStatus.DRIVER_ARRIVED
+                    && status != RideStatus.IN_PROGRESS
+                    && status != RideStatus.COMPLETED) {
+                throw new RuntimeException(
+                        "Invalid driver status update"
+                );
+            }
+
+            if (status == RideStatus.COMPLETED) {
+                driverClient.updateDriverAvailability(
+                        ride.getDriverId(),
+                        Map.of("available", true),
+                        internalServiceKey
+                );
+            }
+
+        } else if (!"ROLE_ADMIN".equals(role)) {
+            throw new RuntimeException("Not authorized");
+        }
+
+        ride.setStatus(status);
+
+        return rideRepository.save(ride);
+    }
+
+    // Admin assigns a driver
+    public Ride assignDriver(Long id, Long driverId) {
+
+        Ride ride = getRide(id);
+
+        if (ride.getStatus() != RideStatus.REQUESTED) {
+            throw new RuntimeException(
+                    "Only requested rides can be assigned"
+            );
+        }
+
+        if (ride.getDriverId() != null) {
+            throw new RuntimeException(
+                    "Ride already has a driver"
+            );
+        }
+
+        // Mark driver as busy
+        driverClient.updateDriverAvailability(
+                driverId,
+                Map.of("available", false),
+                internalServiceKey
+        );
+
+        ride.setDriverId(driverId);
+        ride.setStatus(RideStatus.ACCEPTED);
+
+        return rideRepository.save(ride);
+    }
+}

@@ -106,3 +106,129 @@
 2026-09-23 08:41:44.083: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-09-23 08:41:44.083: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-09-23 08:58:32.164: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-09-23 09:42:00.398: [INFO] CurrentProfilePath: C:\Users\karth\OneDrive\Documents\SOA-1\experiments1 -6\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-09-23 09:42:00.398: [INFO] Profiles total count: 1
+2026-09-23 09:42:00.398: [INFO] Profile: name=Profile 1 path=C:\Users\karth\OneDrive\Documents\SOA-1\experiments1 -6\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-09-23 09:42:00.398: [INFO] LastUsedProfileDir: C:\Users\karth\OneDrive\Documents\SOA-1\experiments1 -6\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-09-23 09:42:00.398: [INFO] OnDoneLoading sync enabled: 0
+2026-09-23 09:42:00.398: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-09-23 09:42:00.398: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-09-23 09:42:00.398: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-09-23 09:58:09.934: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 05:15:26.292: [INFO] CurrentProfilePath: C:\Users\karth\OneDrive\Documents\SOA-1\experiments1 -6\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 05:15:26.292: [INFO] Profiles total count: 1
+2026-10-29 05:15:26.292: [INFO] Profile: name=Profile 1 path=C:\Users\karth\OneDrive\Documents\SOA-1\experiments1 -6\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-10-29 05:15:26.292: [INFO] LastUsedProfileDir: C:\Users\karth\OneDrive\Documents\SOA-1\experiments1 -6\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 05:15:26.292: [INFO] OnDoneLoading sync enabled: 0
+2026-10-29 05:15:26.292: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-29 05:15:26.292: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-29 05:15:26.292: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 05:15:56.807: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 13:17:10.677: [INFO] CurrentProfilePath: C:\Users\karth\OneDrive\Documents\SOA-1\experiments1 -6\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 13:17:10.677: [INFO] Profiles total count: 1
+2026-10-29 13:17:10.677: [INFO] Profile: name=Profile 1 path=C:\Users\karth\OneDrive\Documents\SOA-1\experiments1 -6\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-10-29 13:17:10.677: [INFO] LastUsedProfileDir: C:\Users\karth\OneDrive\Documents\SOA-1\experiments1 -6\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 13:17:10.677: [INFO] OnDoneLoading sync enabled: 0
+2026-10-29 13:17:10.677: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-29 13:17:10.677: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-29 13:17:10.677: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 13:19:00.080: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 13:42:23.880: [INFO] CurrentProfilePath: C:\Users\karth\OneDrive\Documents\SOA-1\experiments1 -6\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 13:42:23.880: [INFO] Profiles total count: 1
+2026-10-29 13:42:23.880: [INFO] Profile: name=Profile 1 path=C:\Users\karth\OneDrive\Documents\SOA-1\experiments1 -6\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-10-29 13:42:23.880: [INFO] LastUsedProfileDir: C:\Users\karth\OneDrive\Documents\SOA-1\experiments1 -6\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 13:42:23.880: [INFO] OnDoneLoading sync enabled: 0
+2026-10-29 13:42:23.880: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-29 13:42:23.880: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-29 13:42:23.880: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 13:55:41.429: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 13:55:58.342: [INFO] CurrentProfilePath: C:\Users\karth\OneDrive\Documents\SOA-1\experiments1 -6\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 13:55:58.342: [INFO] Profiles total count: 1
+2026-10-29 13:55:58.342: [INFO] Profile: name=Profile 1 path=C:\Users\karth\OneDrive\Documents\SOA-1\experiments1 -6\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-10-29 13:55:58.342: [INFO] LastUsedProfileDir: C:\Users\karth\OneDrive\Documents\SOA-1\experiments1 -6\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 13:55:58.342: [INFO] OnDoneLoading sync enabled: 0
+2026-10-29 13:55:58.342: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-29 13:55:58.342: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-29 13:55:58.342: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 14:52:04.048: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 15:11:55.139: [INFO] CurrentProfilePath: C:\Users\karth\OneDrive\Documents\SOA-1\experiments1 -6\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 15:11:55.139: [INFO] Profiles total count: 1
+2026-10-29 15:11:55.139: [INFO] Profile: name=Profile 1 path=C:\Users\karth\OneDrive\Documents\SOA-1\experiments1 -6\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-10-29 15:11:55.139: [INFO] LastUsedProfileDir: C:\Users\karth\OneDrive\Documents\SOA-1\experiments1 -6\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 15:11:55.139: [INFO] OnDoneLoading sync enabled: 0
+2026-10-29 15:11:55.139: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-29 15:11:55.139: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-29 15:11:55.139: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 15:30:44.294: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 06:01:22.090: [INFO] CurrentProfilePath: C:\Users\karth\OneDrive\Documents\SOA-1\UrbandGlide-backend-updated\UrbandGlide-backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-28 06:01:22.091: [INFO] Profiles total count: 1
+2026-11-28 06:01:22.091: [INFO] Profile: name=Profile 1 path=C:\Users\karth\OneDrive\Documents\SOA-1\UrbandGlide-backend-updated\UrbandGlide-backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-11-28 06:01:22.091: [INFO] LastUsedProfileDir: C:\Users\karth\OneDrive\Documents\SOA-1\UrbandGlide-backend-updated\UrbandGlide-backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-28 06:01:22.091: [INFO] OnDoneLoading sync enabled: 0
+2026-11-28 06:01:22.091: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-28 06:01:22.091: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-28 06:01:22.091: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 06:09:17.743: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 06:29:09.905: [INFO] CurrentProfilePath: C:\Users\karth\OneDrive\Documents\SOA-1\UrbandGlide-backend-updated\UrbandGlide-backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-28 06:29:09.905: [INFO] Profiles total count: 1
+2026-11-28 06:29:09.905: [INFO] Profile: name=Profile 1 path=C:\Users\karth\OneDrive\Documents\SOA-1\UrbandGlide-backend-updated\UrbandGlide-backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-11-28 06:29:09.905: [INFO] LastUsedProfileDir: C:\Users\karth\OneDrive\Documents\SOA-1\UrbandGlide-backend-updated\UrbandGlide-backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-28 06:29:09.905: [INFO] OnDoneLoading sync enabled: 0
+2026-11-28 06:29:09.905: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-28 06:29:09.905: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-28 06:29:09.905: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 06:30:07.000: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 06:30:07.093: [INFO] CurrentProfilePath: C:\Users\karth\OneDrive\Documents\SOA-1\UrbandGlide-backend-updated\UrbandGlide-backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-28 06:30:07.093: [INFO] Profiles total count: 1
+2026-11-28 06:30:07.093: [INFO] Profile: name=Profile 1 path=C:\Users\karth\OneDrive\Documents\SOA-1\UrbandGlide-backend-updated\UrbandGlide-backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-11-28 06:30:07.093: [INFO] LastUsedProfileDir: C:\Users\karth\OneDrive\Documents\SOA-1\UrbandGlide-backend-updated\UrbandGlide-backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-28 06:30:07.093: [INFO] OnDoneLoading sync enabled: 0
+2026-11-28 06:30:07.093: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-28 06:30:07.093: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-28 06:30:07.093: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 06:31:34.174: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 06:31:34.225: [INFO] CurrentProfilePath: C:\Users\karth\OneDrive\Documents\SOA-1\UrbandGlide-backend-updated\UrbandGlide-backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-28 06:31:34.225: [INFO] Profiles total count: 1
+2026-11-28 06:31:34.225: [INFO] Profile: name=Profile 1 path=C:\Users\karth\OneDrive\Documents\SOA-1\UrbandGlide-backend-updated\UrbandGlide-backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-11-28 06:31:34.225: [INFO] LastUsedProfileDir: C:\Users\karth\OneDrive\Documents\SOA-1\UrbandGlide-backend-updated\UrbandGlide-backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-28 06:31:34.225: [INFO] OnDoneLoading sync enabled: 0
+2026-11-28 06:31:34.225: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-28 06:31:34.225: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-28 06:31:34.225: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 08:08:12.698: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 08:18:31.173: [INFO] CurrentProfilePath: C:\Users\karth\OneDrive\Documents\SOA-1\UrbandGlide-backend-updated\UrbandGlide-backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-28 08:18:31.173: [INFO] Profiles total count: 1
+2026-11-28 08:18:31.173: [INFO] Profile: name=Profile 1 path=C:\Users\karth\OneDrive\Documents\SOA-1\UrbandGlide-backend-updated\UrbandGlide-backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-11-28 08:18:31.173: [INFO] LastUsedProfileDir: C:\Users\karth\OneDrive\Documents\SOA-1\UrbandGlide-backend-updated\UrbandGlide-backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-28 08:18:31.173: [INFO] OnDoneLoading sync enabled: 0
+2026-11-28 08:18:31.173: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-28 08:18:31.173: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-28 08:18:31.173: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 16:13:06.969: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 16:20:18.644: [INFO] CurrentProfilePath: C:\Users\karth\OneDrive\Documents\SOA-1\UrbandGlide-backend-updated\UrbandGlide-backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-28 16:20:18.644: [INFO] Profiles total count: 1
+2026-11-28 16:20:18.645: [INFO] Profile: name=Profile 1 path=C:\Users\karth\OneDrive\Documents\SOA-1\UrbandGlide-backend-updated\UrbandGlide-backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-11-28 16:20:18.645: [INFO] LastUsedProfileDir: C:\Users\karth\OneDrive\Documents\SOA-1\UrbandGlide-backend-updated\UrbandGlide-backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-28 16:20:18.645: [INFO] OnDoneLoading sync enabled: 0
+2026-11-28 16:20:18.645: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-28 16:20:18.645: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-28 16:20:18.645: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 18:57:25.839: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 18:57:39.263: [INFO] CurrentProfilePath: C:\Users\karth\OneDrive\Documents\SOA-1\UrbandGlide-backend-updated\UrbandGlide-backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-28 18:57:39.263: [INFO] Profiles total count: 1
+2026-11-28 18:57:39.263: [INFO] Profile: name=Profile 1 path=C:\Users\karth\OneDrive\Documents\SOA-1\UrbandGlide-backend-updated\UrbandGlide-backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-11-28 18:57:39.263: [INFO] LastUsedProfileDir: C:\Users\karth\OneDrive\Documents\SOA-1\UrbandGlide-backend-updated\UrbandGlide-backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-28 18:57:39.263: [INFO] OnDoneLoading sync enabled: 0
+2026-11-28 18:57:39.263: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-28 18:57:39.263: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-28 18:57:39.263: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 20:37:12.935: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 20:43:04.870: [INFO] CurrentProfilePath: C:\Users\karth\OneDrive\Documents\SOA-1\UrbandGlide-backend-updated\UrbandGlide-backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-28 20:43:04.870: [INFO] Profiles total count: 1
+2026-11-28 20:43:04.870: [INFO] Profile: name=Profile 1 path=C:\Users\karth\OneDrive\Documents\SOA-1\UrbandGlide-backend-updated\UrbandGlide-backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-11-28 20:43:04.870: [INFO] LastUsedProfileDir: C:\Users\karth\OneDrive\Documents\SOA-1\UrbandGlide-backend-updated\UrbandGlide-backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-28 20:43:04.870: [INFO] OnDoneLoading sync enabled: 0
+2026-11-28 20:43:04.870: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-28 20:43:04.870: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-28 20:43:04.870: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 21:03:53.061: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

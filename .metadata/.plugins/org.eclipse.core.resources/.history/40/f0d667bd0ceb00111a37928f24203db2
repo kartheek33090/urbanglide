@@ -1,0 +1,179 @@
+
+package com.klu.controller;
+
+import com.klu.entity.Driver;
+import com.klu.dto.DriverAvailabilityResponse;
+import com.klu.dto.DriverInternalResponse;
+import com.klu.service.DriverService;
+
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+import org.springframework.security.core.Authentication;
+import org.springframework.web.bind.annotation.*;
+import org.springframework.web.server.ResponseStatusException;
+
+import java.nio.charset.StandardCharsets;
+import java.security.MessageDigest;
+import java.util.List;
+import java.util.Map;
+
+@RestController
+@RequestMapping("/drivers")
+public class DriverController {
+
+    private final DriverService driverService;
+
+    @Value("${internal.service-key}")
+    private String internalServiceKey;
+
+    public DriverController(DriverService driverService) {
+        this.driverService = driverService;
+    }
+
+    // Admin adds a driver
+    @PostMapping
+    public ResponseEntity<Driver> addDriver(@RequestBody Driver driver) {
+        return ResponseEntity.ok(driverService.addDriver(driver));
+    }
+
+    // Admin views all drivers
+    @GetMapping
+    public ResponseEntity<List<Driver>> getAllDrivers() {
+        return ResponseEntity.ok(driverService.getAllDrivers());
+    }
+
+    // Driver views own profile
+    @GetMapping("/me")
+    public ResponseEntity<Driver> getMyProfile(
+            Authentication authentication) {
+
+        Long authUserId = (Long) authentication.getPrincipal();
+
+        return ResponseEntity.ok(
+                driverService.getDriverByAuthUserId(authUserId)
+        );
+    }
+
+    // Internal: Find driver by Auth User ID
+    @GetMapping("/internal/by-auth-user/{authUserId}")
+    public ResponseEntity<DriverInternalResponse> getDriverByAuthUserId(
+            @PathVariable Long authUserId,
+            @RequestHeader("X-INTERNAL-SERVICE-KEY") String providedKey) {
+
+        validateInternalKey(providedKey);
+
+        Driver driver = driverService.getDriverByAuthUserId(authUserId);
+
+        DriverInternalResponse response = new DriverInternalResponse(
+                driver.getId(),
+                driver.getAuthUserId(),
+                driver.isAvailable()
+        );
+
+        return ResponseEntity.ok(response);
+    }
+
+    // Internal: Find driver by Driver Profile ID
+    @GetMapping("/internal/by-profile/{driverId}")
+    public ResponseEntity<DriverInternalResponse> getDriverByProfileId(
+            @PathVariable Long driverId,
+            @RequestHeader("X-INTERNAL-SERVICE-KEY") String providedKey) {
+
+        validateInternalKey(providedKey);
+
+        Driver driver = driverService.getDriverById(driverId)
+                .orElseThrow(() -> new ResponseStatusException(
+                        HttpStatus.NOT_FOUND,
+                        "Driver not found"
+                ));
+
+        DriverInternalResponse response = new DriverInternalResponse(
+                driver.getId(),
+                driver.getAuthUserId(),
+                driver.isAvailable()
+        );
+
+        return ResponseEntity.ok(response);
+    }
+
+    // Admin views driver by ID
+    @GetMapping("/{id}")
+    public ResponseEntity<Driver> getDriverById(
+            @PathVariable Long id) {
+
+        return driverService.getDriverById(id)
+                .map(ResponseEntity::ok)
+                .orElse(ResponseEntity.notFound().build());
+    }
+
+    // View available drivers
+    @GetMapping("/available")
+    public ResponseEntity<List<DriverAvailabilityResponse>>
+            getAvailableDrivers() {
+
+        return ResponseEntity.ok(
+                driverService.getAvailableDrivers()
+        );
+    }
+
+    // Admin updates driver details
+    @PutMapping("/{id}")
+    public ResponseEntity<Driver> updateDriver(
+            @PathVariable Long id,
+            @RequestBody Driver driver) {
+
+        return ResponseEntity.ok(
+                driverService.updateDriver(id, driver)
+        );
+    }
+
+    // Internal: Update driver availability
+    @PutMapping("/{id}/availability")
+    public ResponseEntity<Driver> updateAvailability(
+            @PathVariable Long id,
+            @RequestBody Map<String, Boolean> request,
+            @RequestHeader("X-INTERNAL-SERVICE-KEY") String providedKey) {
+
+        validateInternalKey(providedKey);
+
+        Boolean available = request.get("available");
+
+        if (available == null) {
+            throw new ResponseStatusException(
+                    HttpStatus.BAD_REQUEST,
+                    "Available field is required"
+            );
+        }
+
+        return ResponseEntity.ok(
+                driverService.updateAvailability(id, available)
+        );
+    }
+
+    // Admin deletes driver
+    @DeleteMapping("/{id}")
+    public ResponseEntity<String> deleteDriver(
+            @PathVariable Long id) {
+
+        driverService.deleteDriver(id);
+
+        return ResponseEntity.ok(
+                "Driver deleted successfully"
+        );
+    }
+
+    // Validate internal service key
+    private void validateInternalKey(String providedKey) {
+
+        if (providedKey == null || !MessageDigest.isEqual(
+                internalServiceKey.getBytes(StandardCharsets.UTF_8),
+                providedKey.getBytes(StandardCharsets.UTF_8))) {
+
+            throw new ResponseStatusException(
+                    HttpStatus.FORBIDDEN,
+                    "Invalid internal service key"
+            );
+        }
+    }
+}
