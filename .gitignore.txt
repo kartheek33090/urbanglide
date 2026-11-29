@@ -23,3 +23,6 @@ application-secret.properties
 # OS
 .DS_Store
 Thumbs.db
+# Eclipse / Spring Tool Suite
+.metadata/
+.recommenders/
